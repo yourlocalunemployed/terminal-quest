@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local player progress — never commit this, it's personal to each player
+progress.json
+*.progress.json
+
+# Editors / OS cruft
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
